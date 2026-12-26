@@ -5,3 +5,4 @@ z = m + n
 
 
 print("the result of addition is : ",z)
+print("the result of substraction is : ",m-n)
